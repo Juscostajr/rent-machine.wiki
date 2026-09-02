@@ -1,0 +1,5 @@
+# Requisitos Funcionais
+- RF01: Contrato de Locação: O sistema deverá permitir o registro de contratos de locação de equipamentos e maquinários de pequeno e grande porte, contendo controle de tempo de permanência, local de entrega, garantias e seguro e valor.
+- RF02: Rastreabilidade: O sistema deverá permitir o controle de retirada e devolução de equipamentos com rastreabilidade em tempo real, com informações de telemetria que gerem alertas para más condições e mau uso.
+- RF03: Manutenção: O sistema deverá permitir o registro de manutenção preventiva e corretiva. Deverá permitir o controle de tempo de uso dos equipamentos para registro de ordens de serviço. Também deverá permitir o registro de inspeções de uso dos equipamentos com fotos e checklists para gerar as ordens de serviço.
+- RF04: Logística: O sistema deverá permitir o registro de entregas e recolhimento de equipamentos contendo preços cobrados, custo e planejamento de rotas.
